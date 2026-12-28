@@ -20,17 +20,6 @@ By **Seife Akalu**, with Claude.
 - Skips cover pages and page numbers, and removes English words
 - Amharic New Testament as the default book, plus your own books
 
-## Run it
-
-Requirements: PHP with the `openssl` and `dom` extensions, and an internet connection.
-
-```bash
-php -S localhost:8000
-```
-
-Then open http://localhost:8000. With XAMPP, copy `index.php` into `htdocs/reader/`, start Apache and open http://localhost/reader/.
-
-If the voice does not play, open `?test=1` after the page address to see why.
 
 ## Add your own books
 
@@ -38,7 +27,7 @@ Create a `books/` folder next to `index.php` and put PDF or text files in it. On
 
 ## Hosting
 
-The host must run PHP and allow outgoing secure connections. GitHub Pages cannot run PHP.
+The host must run PHP and allow outgoing secure connections.
 
 ## Optional keys
 
