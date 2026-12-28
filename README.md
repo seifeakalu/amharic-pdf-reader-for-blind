@@ -2,7 +2,7 @@
 
 Reads Amharic PDFs and text aloud. Built with PHP, HTML and JavaScript in a single `index.php`.
 
-**Live site:** _not online yet_ <!-- replace with: [Open the reader](https://YOUR-SITE-URL) -->
+**Live site:** _not online yet_ <!-- replace with: [Open the reader](https://seka.alwaysdata.net/reader/) -->
 
 By **Seife Akalu**, with Claude.
 
